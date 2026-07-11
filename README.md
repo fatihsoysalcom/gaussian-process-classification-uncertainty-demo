@@ -1,0 +1,2 @@
+# gaussian-process-classification-uncertainty-demo
+This example demonstrates Gaussian Process Classification (GPC) for a binary classification problem. It uses synthetic 2D data to train a GPC model and visualizes the decision boundary along with the predicted probabilities. The probability contours highlight regions of uncertainty, a key feature of GPC, where the model is less confident in its cla
